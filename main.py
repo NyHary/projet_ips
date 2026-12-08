@@ -3,6 +3,7 @@ import pandas as pd
 # Chaque niveau : le fichier a lire et la colonne de l'IPS
 niveaux = {
     "colleges": {"fichier": "data/ips-colleges-rhone.csv", "colonne": "ips"},
+    "lycees": {"fichier": "data/ips-lycees-rhone.csv", "colonne": "ips_etab"},
 }
 
 lignes = []
